@@ -54,7 +54,7 @@ powershell -ExecutionPolicy Bypass -File .\wireshark-5g-nr-lte-profile\install.p
 
 次に、商用 5G NSA 環境（LTE B20 アンカー + 5G NR n78 80 MHz）での端末側 L1/L2 実測画面と、同時に記録した [`02_5g_nsa_endc_scg_addition_lte_nr_rrc.pcapng`](https://github.com/tsebai/wireshark-5g-nr-lte-profile/blob/main/traces/02_5g_nsa_endc_scg_addition_lte_nr_rrc.pcapng)（フレーム #8：1,180 バイトの `RRCConnectionReconfiguration`）です。
 
-![OnePlus 8T 5G NSA n78 80 MHz L1/L2 Telemetry](https://hicelltek.com/images/monitor-proof/monitor-5g-nsa-n78-80mhz-dl.png)
+![OnePlus 8T 5G NSA n78 80 MHz L1/L2 Telemetry](https://raw.githubusercontent.com/tsebai/wireshark-5g-nr-lte-profile/main/screenshots/03-monitor-5g-nsa-n78-80mhz-dl.png)
 
 ![Wireshark 4.6.10 EN-DC nr-SecondaryCellGroupConfig spCellConfig](https://raw.githubusercontent.com/tsebai/wireshark-5g-nr-lte-profile/main/screenshots/02-wireshark-5g-nsa-endc-reconfig-profile.png)
 
